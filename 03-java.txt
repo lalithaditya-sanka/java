@@ -1,0 +1,16 @@
+1. java is both compiled and interpreted.
+
+2. JDK -> JRE -> JVM
+
+3. working:
+
+    - JDK is responsible for converting source code into byte code (.class file)
+    - JVM is responsible for loading, and executing the byte code. 
+    - JRE provides core java libraries required to JVM to run Java applications.
+
+4. memory management in JVM:
+
+    - objects are in heap.
+    - each method has it's own stack where local variables are stored.
+    - method definition / byte code, static variables are in method area.
+    - string constants are in SCP which resides in heap (java 8 & above).

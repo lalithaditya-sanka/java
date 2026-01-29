@@ -1,0 +1,7 @@
+1. class and object
+2. constructor
+3. this
+4. encapsulation
+5. inheritance
+6. polymorphism
+7. abstraction

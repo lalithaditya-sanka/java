@@ -1,0 +1,29 @@
+1. thread: 
+
+    - light weight process
+    - multiple threads can execute at a same time
+    - threads share resources
+    - CPU scheduler is responsible for thread execution
+
+2. Thread class:
+
+    - start(), run()
+    - getPriority(), setPriority() [range: 1 - 10]
+    - Thread.sleep()
+    - join()
+    - wait(), notify()
+
+3. Runnable interface
+
+4. Race condition:
+
+    - when multiple threads modify a resource at a same time. (unexpected o/p)
+    - synchronized
+
+5. thread states:
+
+    - New state
+    - Runnable state: start()
+    - Running state: run()
+    - Waiting state: sleep()
+    - Dead state: stop()

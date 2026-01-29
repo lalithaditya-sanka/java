@@ -1,0 +1,28 @@
+1. access modifiers: public, default, protected, private
+
+2. final keyword:
+
+    - variable: constant
+    - method: cannot be overriden
+    - class: stops inheritance
+
+3. abstract class:
+
+    - an abstract class may or maynot have abstract methods.
+    - you cannot create an object of abstract class.
+    - the class which inherits abstract class must implement abstract methods.
+
+4. interfaces:
+
+    - by default all methods are public and abstract.
+    - supports multiple inheritance.
+    - by default every variable is public and static.
+
+5. errors: compile-time, logical and runtime errors
+
+    - try: critical code
+    - catch: executes if try blocks throws an error object.
+    - throw: when you want to create your own exception.
+    - checked vs unchecked exceptions
+    - throws: ducking an exception
+    - finally: executes irrespective of execution of try and catch block.

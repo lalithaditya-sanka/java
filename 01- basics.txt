@@ -1,0 +1,7 @@
+1. output and input
+2. datatypes
+3. conditionals
+4. switch
+5. loops
+6. arrays and strings
+7. methods

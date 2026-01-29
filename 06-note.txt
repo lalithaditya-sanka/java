@@ -1,0 +1,7 @@
+1. this refers to the current object.
+2. super refers to the parent object.
+3. java doesnot support multiple inheritance.
+4. which method to call is based upon the object created.
+5. String: immutable. StringBuffer: mutable
+6. every class in java extends the Object class.
+7. when you print an object, toString() is invoked.
